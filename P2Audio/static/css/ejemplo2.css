@@ -1,0 +1,37 @@
+:root{
+    --maxw:600;
+    --gap: 12px;
+    --fs: clamp(14px, 2.5vw, 18px);
+} 
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    text-align: center;
+    margin: 0;
+    padding: 1em;
+    background: #f9f9f9;
+    font-size: var(--fs);
+}
+
+h1 {
+    margin: 0 0 1em 0;
+    font-size: clamp(20px,5vw,28px);
+}
+
+audio {
+    width: 100%;
+    max-width: var(--maxw);
+    margin: auto;
+    display: block;
+}
+/*Responsivo para tabletas */
+@media (max-width:768px){
+#btnPlay{font-size: 1em;}
+}
+
+/*Responsivo para Moviles */
+@media (max-width:480px){
+#btnPlay{padding:.4em .6rem;}
+#slidervVolumen {flex-basis: 100px;}
+
+}
